@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "fields": [
+    {
+      "key": "msg",
+      "type": "string",
+      "label": "msg",
+      "required": true
+    }
+  ]
+}
